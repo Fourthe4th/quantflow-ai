@@ -1,4 +1,4 @@
-# QuantFlow AI — BTC Trading Research & Automation Platform
+# QuantFlow AI â€” BTC Trading Research & Automation Platform
 
 QuantFlow AI is a full-stack BTC trading research platform built for software engineering, data engineering, AI/ML, cloud, and fintech portfolio value.
 
